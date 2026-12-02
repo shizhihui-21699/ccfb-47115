@@ -16,3 +16,14 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Ruby
+.bundle/
+vendor/bundle/
+*.gem
+coverage/
+.rspec_status
+.yardoc/
+
+# macOS
+.DS_Store

@@ -1,0 +1,8 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# 充装前检查服务命令行入口。
+# 用法见: ruby bin/fill_station help
+require_relative "../lib/gas_cylinder_fill"
+
+exit(GasCylinderFill::Cli.start(ARGV))
